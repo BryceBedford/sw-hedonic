@@ -1,0 +1,6 @@
+house_type,parcels,median_beds,median_baths,median_value,predicted_value
+"Detached, single family (base)",156,3,2,416460,1059000
+"Semi-detached, single family",280,3,1.5,310375,985000
+"Row, single family",654,3,2.5,709590,609000
+"Condo, horizontal",730,2,2,623990,573000
+"Condo, vertical",2231,1,1,343280,455000

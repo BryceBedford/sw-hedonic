@@ -1,0 +1,16 @@
+# R / RStudio
+.Rhistory
+.RData
+.Rproj.user/
+.Renviron
+
+# macOS
+.DS_Store
+
+# raw downloads are too large for GitHub; see data/raw/README.md
+data/raw/*
+!data/raw/README.md
+
+# rebuilt by R/01_build_data.R
+output/sw_hedonic_data.csv
+_archive/
